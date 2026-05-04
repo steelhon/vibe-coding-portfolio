@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>steelhon | Personal Portfolio</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <button class="icon-button" type="button" aria-label="이전 페이지">‹</button>
+        <strong>steelhon</strong>
+        <button class="icon-button" type="button" aria-label="메뉴">☰</button>
+      </header>
+
+      <section class="profile-card" aria-labelledby="profile-title">
+        <div class="profile-main">
+          <img class="avatar" src="./assets/profile-gym.png" alt="거울 앞에서 운동복을 입은 프로필 사진" />
+          <div class="profile-stats">
+            <div>
+              <strong>24</strong>
+              <span>posts</span>
+            </div>
+            <div>
+              <strong>1.8k</strong>
+              <span>followers</span>
+            </div>
+            <div>
+              <strong>365</strong>
+              <span>days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-copy">
+          <h1 id="profile-title">steelhon</h1>
+          <p class="category">Personal archive</p>
+          <p>
+            운동과 일상을 통해 자기관리와 꾸준함을 기록하는 개인 포트폴리오.
+          </p>
+        </div>
+
+        <div class="actions">
+          <a href="#about" class="primary-action">About</a>
+          <a href="#archive" class="secondary-action">Archive</a>
+        </div>
+      </section>
+
+      <section class="story-row" aria-label="키워드">
+        <button class="story is-active" type="button" data-filter="all">
+          <span>All</span>
+        </button>
+        <button class="story" type="button" data-filter="fitness">
+          <span>Fitness</span>
+        </button>
+        <button class="story" type="button" data-filter="coffee">
+          <span>Coffee</span>
+        </button>
+        <button class="story" type="button" data-filter="city">
+          <span>City</span>
+        </button>
+      </section>
+
+      <section id="about" class="about-panel">
+        <p class="eyebrow">ABOUT</p>
+        <h2>You never fail until you stop trying.</h2>
+        <div class="about-grid">
+          <div>
+            <span>Bio</span>
+            <strong>운동 + 일상</strong>
+          </div>
+          <div>
+            <span>Mindset</span>
+            <strong>Discipline</strong>
+          </div>
+          <div>
+            <span>Keyword</span>
+            <strong>Movement, Coffee, City</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="archive" class="archive">
+        <div class="section-title">
+          <p class="eyebrow">ARCHIVE</p>
+          <h2>Daily Frames</h2>
+        </div>
+
+        <div class="feed-grid">
+          <article class="post-card" data-category="city">
+            <img src="./assets/city-day.png" alt="남산타워와 한강 주변 도시 풍경" />
+            <div>
+              <span>City</span>
+              <h3>Seoul in motion</h3>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="coffee">
+            <img src="./assets/coffee.png" alt="블루보틀 커피 컵을 들고 있는 손" />
+            <div>
+              <span>Coffee</span>
+              <h3>Small pause</h3>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="fitness">
+            <img src="./assets/profile-gym.png" alt="운동 공간에서 거울 셀피를 찍는 모습" />
+            <div>
+              <span>Fitness</span>
+              <h3>Keep showing up</h3>
+            </div>
+          </article>
+
+          <article class="post-card wide" data-category="city">
+            <img src="./assets/city-night.png" alt="밤의 한강과 다리 야경" />
+            <div>
+              <span>Night Walk</span>
+              <h3>City lights archive</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
